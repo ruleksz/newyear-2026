@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #0f2027, #000);
+  height: 100vh;
+  overflow: hidden;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* STAR ANIMATION */
+.stars {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: url("https://raw.githubusercontent.com/VincentGarreau/particles.js/master/demo/media/star.png");
+  animation: moveStars 60s linear infinite;
+  opacity: 0.4;
+}
+
+@keyframes moveStars {
+  from { background-position: 0 0; }
+  to { background-position: 10000px 5000px; }
+}
+
+/* GLASS CARD */
+.card {
+  backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.08);
+  padding: 3rem 4rem;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 0 40px rgba(0,255,255,0.3);
+  z-index: 1;
+}
+
+.glow {
+  font-size: 2.5rem;
+  text-shadow: 0 0 20px cyan;
+}
+
+.year {
+  font-size: 4rem;
+  margin: 10px 0;
+  color: #00ffff;
+}
+
+.message {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* COUNTDOWN */
+.countdown {
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+  justify-content: center;
+}
+
+.time-box {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,255,255,0.4);
+}
+
+.time-box span {
+  font-size: 2rem;
+  display: block;
+}
+
+.time-box small {
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  opacity: 0.8;
+}
